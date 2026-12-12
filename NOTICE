@@ -1,0 +1,18 @@
+vkdispatch
+Copyright 2024 The Regents of the University of California
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Native distributions of vkdispatch (vkdispatch / vkdispatch-vulkan-native)
+compile and/or statically link the following third-party open-source software,
+whose license texts are distributed alongside this package:
+
+- VkFFT (https://github.com/DTolm/VkFFT) — MIT License
+- Vulkan Memory Allocator (https://github.com/GPUOpen-LibrariesAndSDKs/VulkanMemoryAllocator) — MIT License
+- volk (https://github.com/zeux/volk) — MIT License
+- Vulkan-Headers (https://github.com/KhronosGroup/Vulkan-Headers) — Apache-2.0 OR MIT
+- Vulkan-Utility-Libraries (https://github.com/KhronosGroup/Vulkan-Utility-Libraries) — Apache-2.0
+- glslang (https://github.com/KhronosGroup/glslang) — BSD-3-Clause / BSD-2-Clause / MIT / Apache-2.0
+- MoltenVK (macOS builds; https://github.com/KhronosGroup/MoltenVK, built with a
+  patched SPIRV-Cross fork to elevate thread_barrier memory scope to Device) —
+  Apache-2.0 (and bundled sub-component licenses)

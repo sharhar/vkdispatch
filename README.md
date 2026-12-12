@@ -186,4 +186,9 @@ Some especially useful tutorials:
 - [Command Graph Recording](https://sharhar.github.io/vkdispatch/tutorials/command_graph_tutorial.html)
 - [Reductions and FFT Workflows](https://sharhar.github.io/vkdispatch/tutorials/reductions_and_fft.html)
 
-Happy GPU programming!
+## License
+
+Copyright © 2024 The Regents of the University of California.
+
+Licensed under the [Apache License, Version 2.0](LICENSE). See [NOTICE](NOTICE) for third-party license attributions.
+
